@@ -1,0 +1,14 @@
+{
+  "name": "street-group/homeowner-parser",
+  "description": "Technical test: parse CSV of homeowner names into JSON",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "files": [
+      "../HomeownerParser.php"
+    ]
+  }
+}
