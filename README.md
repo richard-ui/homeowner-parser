@@ -1,6 +1,14 @@
 # Homeowner Names - Technical Test
+
+## Description
+
+This solution was implemented in plain PHP as a stateless parser. The HomeownerParser class reads a 
+CSV of homeowner names, splits multiple people per row, normalizes titles, handles shared last names and initials, 
+and outputs structured data in JSON format. Built using PHP core functions (str_getcsv, preg_split, json_encode) 
+with custom logic to meet the requirements.
+
 ## How to Test
-1. Open your terminal and navigate to the project folder. `(home-owner-parser)`
+1. Clone repo, open your terminal and ensure you are in the homeowner-parser directory.
 2. Run the application using PHP: 
 
 `php run.php`
